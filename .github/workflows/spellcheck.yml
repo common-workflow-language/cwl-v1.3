@@ -21,7 +21,7 @@ jobs:
         uses: codespell-project/actions-codespell@8f01853be192eb0f849a5c7d721450e7a467c579 # v2.2
         with:
           skip: EDAM.owl,foaf.rdf,underscore.js,CODE_OF_CONDUCT.md
-      - uses: rojopolis/spellcheck-github-actions@dad57fc333130f4c9ae9632a6ad7ddc4de3515a2 # 0.69.0
+      - uses: rojopolis/spellcheck-github-actions@46744bf125ab863939a56ecfe2c12cce6f9f7388 # 0.70.0
         name: Spellcheck
         # https://github.com/marketplace/actions/github-spellcheck-action
         # To run locally, `pip install pyspelling`, followed by
